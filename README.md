@@ -1,65 +1,177 @@
-# Agriculture Management System
+# 🌾 Agriculture Management System
 
-## About the Project
+A web-based application developed using **PHP and MySQL** to simplify agricultural business operations through a centralized management platform.
 
-The Agriculture Management System is a web-based application developed using PHP and MySQL. It helps manage agricultural business information through a simple web interface.
+The system provides an organized interface to manage farmer records, company information, agricultural products, loans, and orders with database integration.
 
-## Technologies Used
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- XAMPP
+## 🌐 Live Demo
 
-## Features
-- Login and authentication
-- Dashboard for managing information
-- Farmer management
-- Company management
-- Product management
-- Loan management
-- Order management
-- Database connectivity using MySQL
+🚀 **[Visit Agriculture Management System](https://agriculturems.infy.click/login.php)**
 
-## Project Screenshots
+## 📌 About the Project
 
-### 1. Screenshot – Application Interface
+The Agriculture Management System is designed to digitize and organize essential agricultural business activities.
+
+It provides a centralized platform where administrators can manage agricultural information, maintain records, and perform database operations through an interactive web interface.
+
+The project demonstrates practical implementation of PHP, MySQL, database connectivity, and CRUD operations.
+
+## ✨ Features
+
+- **User Authentication:** Login and logout functionality.
+- **Dashboard:** Centralized navigation to application modules.
+- **Farmer Management:** Add, view, update, and delete farmer records.
+- **Company Management:** Maintain company information.
+- **Product Management:** Manage agricultural products and categories.
+- **Loan Management:** Record loan details, dates, and amounts.
+- **Order Management:** Maintain product orders and farmer details.
+- **Loan Activity Logging:** Automatically record loan insertion activity in the loan log table using PHP.
+- **Database Management:** Store, retrieve, and update application data using MySQL.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend Development |
+| MySQL | Database Management |
+| HTML5 | Frontend Structure |
+| CSS3 | Styling |
+| JavaScript | Client-side Functionality |
+| XAMPP | Local Development Environment |
+| phpMyAdmin | Database Administration |
+| InfinityFree | Live Deployment |
+
+## 📸 Project Screenshots
+
+### 1. Application Interface
+
 ![Application Screenshot](Screenshot%20%28221%29.png)
 
-### 2. Screenshot – Management Interface
-![Management Screenshot](Screenshot%20%28222%29.png)
+### 2. Management Dashboard
 
-### 3. Screenshot – Farmer / Company Management
+![Management Interface](Screenshot%20%28222%29.png)
+
+### 3. Farmer / Company Management
+
 ![Farmer and Company Management](Screenshot%20%28223%29.png)
 
-### 4. Screenshot – Product / Loan Management
+### 4. Product / Loan Management
+
 ![Product and Loan Management](Screenshot%20%28225%29.png)
 
-### 5. Screenshot – Application Module
+### 5. Application Module
+
 ![Application Module](Screenshot%20%28229%29.png)
 
-## Project Structure
+## 📂 Project Structure
 
-The project contains PHP files for login, dashboard, farmer, company, product, loan, and order management, along with database connection and CSS files.
+```text
+Agriculture-Management-System/
+│
+├── add_farmer.php
+├── add_company.php
+├── add_product.php
+├── add_loan.php
+├── add_order.php
+│
+├── admin.php
+├── dashboard.php
+├── login.php
+├── logout.php
+│
+├── update.php
+├── delete.php
+├── view.php
+│
+├── procedure.php
+├── trigger.php
+├── db_connect.php
+├── login.css
+│
+├── agriculture_management_system (1).sql
+│
+├── Screenshot (221).png
+├── Screenshot (222).png
+├── Screenshot (223).png
+├── Screenshot (225).png
+├── Screenshot (229).png
+│
+└── README.md
+```
 
-## How to Run the Project
+## ⚙️ How to Run the Project Locally
 
-1. Install XAMPP on your computer.
-2. Copy the project folder into the `htdocs` directory.
-3. Start Apache and MySQL from the XAMPP Control Panel.
-4. Create or import the project database using phpMyAdmin.
-5. Update the database connection settings in `db_connect.php`.
-6. Open your browser and visit `http://localhost/AMS/`.
+**Step 1:** Install XAMPP on your computer.
 
-## Database
+**Step 2:** Clone the repository.
 
-This project uses MySQL to store and manage application data. Import the database SQL file before running the application.
+```bash
+git clone https://github.com/komalakhand/agriculture-management-system.git
+```
 
-## Project Purpose
+**Step 3:** Copy the project folder into the XAMPP `htdocs` directory. Rename it to `AMS` if needed.
 
-The purpose of the Agriculture Management System is to develop a centralized web-based platform that simplifies the management of agricultural business operations. The system enables efficient handling of farmer records, company information, product details, loan records, and order management through an organized interface. By integrating PHP with a MySQL database, the application supports structured data storage, retrieval, and updates, helping improve record accuracy, accessibility, and operational efficiency.
+**Step 4:** Start Apache and MySQL from the XAMPP Control Panel.
 
-## Author
+**Step 5:** Open phpMyAdmin and create a database named:
+
+```text
+agriculture_management_system
+```
+
+**Step 6:** Import the provided SQL file into the database.
+
+**Step 7:** Configure the database credentials in `db_connect.php` according to your local MySQL setup.
+
+**Step 8:** Open the application in your browser:
+
+```text
+http://localhost/AMS/
+```
+
+## 🗄️ Database
+
+The application uses MySQL for structured data storage and management.
+
+**Main Database Tables:**
+
+- `users`
+- `farmer`
+- `company`
+- `product`
+- `loan`
+- `loan_log`
+- `orders`
+
+The database also includes a `farmer_view` view for retrieving organized farmer information.
+
+## 🎯 Project Objectives
+
+- Develop a centralized agricultural management platform.
+- Simplify farmer and company record management.
+- Organize product, loan, and order information.
+- Implement database-driven CRUD operations.
+- Apply PHP and MySQL concepts in a real-world application.
+
+## 🔮 Future Enhancements
+
+- Advanced analytics and visual reports.
+- Farmer-wise loan and order summaries.
+- Improved search and filtering functionality.
+- Role-based access management.
+- Automated report generation.
+
+## 👩‍💻 Author
 
 **Komal Akhand**
+
+B.Tech – Computer Science and Engineering (Data Science)
+
+- **GitHub:** [komalakhand](https://github.com/komalakhand)
+- **LinkedIn:** [Komal Akhand](https://www.linkedin.com/in/komal-akhand-78305329a/)
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
+**Developed with ❤️ using PHP and MySQL.**
