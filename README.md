@@ -8,6 +8,15 @@ The system provides an organized interface to manage farmer records, company inf
 
 🚀 **[Visit Agriculture Management System](https://agriculturems.infy.click/login.php)**
 
+## 🔐 Demo Login Credentials
+
+Use the following credentials to explore the live application:
+
+- **Username:** demo_user
+- **Password:** Your-Demo-Password
+
+**Note:** These credentials are provided only for project demonstration.
+
 ## 📌 About the Project
 
 The Agriculture Management System is designed to digitize and organize essential agricultural business activities.
