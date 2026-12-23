@@ -12,8 +12,8 @@ The system provides an organized interface to manage farmer records, company inf
 
 Use the following credentials to explore the live application:
 
-- **Username:** demo_user
-- **Password:** Your-Demo-Password
+- **Username:** komal
+- **Password:** Admin@123
 
 **Note:** These credentials are provided only for project demonstration.
 
